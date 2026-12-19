@@ -1,4 +1,4 @@
-# Olá, meu nome é Delson Pilar - Desenvolvedor Back-End
+# Delson Pilar - Desenvolvedor com foco em Back-End
 
 ### Tecnologias que trabalho:
 
@@ -11,17 +11,10 @@
 ### Econtre-me:
 
 <a href="https://www.linkedin.com/in/delson-dubal-pilar-2132a32b3/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-<a href="malito:dubalpilardelson@gmail.com">
+<a href="malito:delsonpilar@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 <div align="center"> 
 </img>
 </div>
-
-
-
-
-
-
-
-</img>
+</
